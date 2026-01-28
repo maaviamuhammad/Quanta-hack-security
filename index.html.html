@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quanta - Securing Digital Identity at an Elite Level</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛡️</text></svg>">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader">
+            <div class="shield">
+                <i class="fas fa-shield-alt"></i>
+            </div>
+            <div class="loading-text">
+                <span class="quanta-text">QUANTA</span>
+                <span class="loading-dots">
+                    <span>.</span>
+                    <span>.</span>
+                    <span>.</span>
+                </span>
+            </div>
+            <p class="security-text">Initializing Security Protocols</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-shield-alt"></i>
+                    <div class="pulse"></div>
+                </div>
+                <span class="logo-text">QUANTA</span>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#how-it-works" class="nav-link"><i class="fas fa-cogs"></i> How It Works</a></li>
+                <li><a href="#pricing" class="nav-link"><i class="fas fa-tags"></i> Pricing</a></li>
+                <li><a href="#membership" class="nav-link"><i class="fas fa-id-card"></i> Membership</a></li>
+                <li><a href="#security" class="nav-link"><i class="fas fa-lock"></i> Security</a></li>
+                <li><a href="#" class="nav-link dashboard-btn" id="dashboardBtn">
+                    <i class="fas fa-user-shield"></i> Dashboard
+                    <span class="live-dot"></span>
+                </a></li>
+            </ul>
+            
+            <div class="mobile-menu-btn">
+                <div class="menu-bar"></div>
+                <div class="menu-bar"></div>
+                <div class="menu-bar"></div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu">
+            <div class="mobile-menu-header">
+                <div class="logo">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>QUANTA</span>
+                </div>
+                <button class="close-menu">&times;</button>
+            </div>
+            <ul class="mobile-nav-links">
+                <li><a href="#home"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#how-it-works"><i class="fas fa-cogs"></i> How It Works</a></li>
+                <li><a href="#pricing"><i class="fas fa-tags"></i> Pricing</a></li>
+                <li><a href="#membership"><i class="fas fa-id-card"></i> Membership</a></li>
+                <li><a href="#security"><i class="fas fa-lock"></i> Security</a></li>
+                <li><a href="#" class="dashboard-link"><i class="fas fa-user-shield"></i> Dashboard</a></li>
+            </ul>
+            <div class="mobile-trust">
+                <div class="trust-item">
+                    <i class="fas fa-shield-check"></i>
+                    <span>256-bit Encrypted</span>
+                </div>
+                <div class="trust-item">
+                    <i class="fas fa-globe"></i>
+                    <span>Global Network</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="cyber-grid"></div>
+        <div class="floating-elements">
+            <div class="floating-shield"><i class="fas fa-shield-alt"></i></div>
+            <div class="floating-lock"><i class="fas fa-lock"></i></div>
+            <div class="floating-check"><i class="fas fa-check-circle"></i></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-crown"></i>
+                    <span>Enterprise-Grade Security</span>
+                </div>
+                
+                <h1 class="hero-title">
+                    <span class="title-line">Protecting Your</span>
+                    <span class="title-line highlight">Digital Identity</span>
+                    <span class="title-line">at Elite Level</span>
+                </h1>
+                
+                <p class="hero-subtitle">
+                    Quanta delivers enterprise-level cybersecurity to protect, verify, and manage your social media presence with absolute trust and precision.
+                </p>
+                
+                <div class="hero-cta">
+                    <button class="cta-btn primary" id="startTrial">
+                        <i class="fas fa-rocket"></i>
+                        <span>Start 1-Month Free Trial</span>
+                        <div class="btn-glow"></div>
+                    </button>
+                    
+                    <button class="cta-btn secondary" id="viewDemo">
+                        <i class="fas fa-play-circle"></i>
+                        <span>View Live Demo</span>
+                    </button>
+                </div>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-value" data-count="99.9">0</div>
+                        <div class="stat-label">Uptime</div>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <div class="stat-value" data-count="10000">0</div>
+                        <div class="stat-label">Protected Accounts</div>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <div class="stat-value" data-count="0">0</div>
+                        <div class="stat-label">Security Breaches</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="security-dashboard">
+                    <div class="dashboard-header">
+                        <div class="dashboard-title">
+                            <i class="fas fa-shield-check"></i>
+                            <h3>Security Dashboard</h3>
+                        </div>
+                        <div class="status-indicator active">
+                            <div class="status-dot"></div>
+                            <span>All Systems Secure</span>
+                        </div>
+                    </div>
+                    
+                    <div class="dashboard-grid">
+                        <div class="dashboard-card threat">
+                            <i class="fas fa-exclamation-triangle"></i>
+                            <h4>Threats Blocked</h4>
+                            <div class="card-value">1,247</div>
+                            <div class="card-trend up">+12%</div>
+                        </div>
+                        
+                        <div class="dashboard-card verification">
+                            <i class="fas fa-check-circle"></i>
+                            <h4>Verified Accounts</h4>
+                            <div class="card-value">5/5</div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 100%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="dashboard-card protection">
+                            <i class="fas fa-shield-alt"></i>
+                            <h4>Protection Level</h4>
+                            <div class="card-value">Elite</div>
+                            <div class="protection-level">
+                                <div class="level-bar"></div>
+                                <div class="level-bar active"></div>
+                                <div class="level-bar active"></div>
+                                <div class="level-bar active"></div>
+                                <div class="level-bar active"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="dashboard-card activity">
+                            <i class="fas fa-chart-line"></i>
+                            <h4>Live Activity</h4>
+                            <div class="activity-monitor">
+                                <div class="activity-line"></div>
+                                <div class="activity-line"></div>
+                                <div class="activity-line"></div>
+                                <div class="activity-line"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="connected-accounts">
+                        <h4>Connected Accounts</h4>
+                        <div class="account-list">
+                            <div class="account-item">
+                                <i class="fab fa-twitter"></i>
+                                <span>Twitter</span>
+                                <div class="account-status secure"></div>
+                            </div>
+                            <div class="account-item">
+                                <i class="fab fa-instagram"></i>
+                                <span>Instagram</span>
+                                <div class="account-status secure"></div>
+                            </div>
+                            <div class="account-item">
+                                <i class="fab fa-linkedin"></i>
+                                <span>LinkedIn</span>
+                                <div class="account-status secure"></div>
+                            </div>
+                            <div class="account-item">
+                                <i class="fab fa-facebook"></i>
+                                <span>Facebook</span>
+                                <div class="account-status warning"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="section works-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">How Quanta Works</h2>
+                <p class="section-subtitle">Four steps to absolute digital security</p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-progress"></div>
+                
+                <div class="timeline-step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <div class="step-icon">
+                            <i class="fas fa-link"></i>
+                        </div>
+                        <h3>Secure Connection</h3>
+                        <p>Connect your social media accounts safely using encrypted OAuth technology with zero data storage.</p>
+                        <div class="step-features">
+                            <span><i class="fas fa-check"></i> End-to-End Encryption</span>
+                            <span><i class="fas fa-check"></i> Zero-Knowledge Protocol</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <div class="step-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Advanced Protection</h3>
+                        <p>AI-powered threat detection monitors for unauthorized access and impersonation attempts 24/7.</p>
+                        <div class="step-features">
+                            <span><i class="fas fa-check"></i> AI Threat Detection</span>
+                            <span><i class="fas fa-check"></i> Real-time Monitoring</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <div class="step-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h3>Verified Status</h3>
+                        <p>Receive a premium verification badge within the Quanta ecosystem, recognized by enterprise partners.</p>
+                        <div class="step-features">
+                            <span><i class="fas fa-check"></i> Blue Tick Verification</span>
+                            <span><i class="fas fa-check"></i> Enterprise Recognition</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-step">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <div class="step-icon">
+                            <i class="fas fa-sliders-h"></i>
+                        </div>
+                        <h3>Total Control</h3>
+                        <p>Manage all security settings, memberships, and payments from a unified, encrypted dashboard.</p>
+                        <div class="step-features">
+                            <span><i class="fas fa-check"></i> Unified Dashboard</span>
+                            <span><i class="fas fa-check"></i> Encrypted Payments</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Security Architecture -->
+    <section id="security" class="section security-section">
+        <div class="cyber-background"></div>
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Security Architecture</h2>
+                <p class="section-subtitle">Built on enterprise-grade protection infrastructure</p>
+            </div>
+            
+            <div class="security-grid">
+                <div class="security-card">
+                    <div class="security-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3>Zero-Trust Network</h3>
+                    <p>Every access request is verified before granting permissions, eliminating blind trust.</p>
+                    <div class="security-tech">
+                        <span>Military-Grade</span>
+                        <span>Multi-Factor Auth</span>
+                    </div>
+                </div>
+                
+                <div class="security-card">
+                    <div class="security-icon">
+                        <i class="fas fa-key"></i>
+                    </div>
+                    <h3>End-to-End Encryption</h3>
+                    <p>256-bit AES encryption ensures your data remains private during transmission and storage.</p>
+                    <div class="security-tech">
+                        <span>AES-256</span>
+                        <span>Perfect Forward Secrecy</span>
+                    </div>
+                </div>
+                
+                <div class="security-card">
+                    <div class="security-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI Threat Detection</h3>
+                    <p>Machine learning algorithms identify and neutralize suspicious activities in real-time.</p>
+                    <div class="security-tech">
+                        <span>Machine Learning</span>
+                        <span>Behavioral Analysis</span>
+                    </div>
+                </div>
+                
+                <div class="security-card">
+                    <div class="security-icon">
+                        <i class="fas fa-history"></i>
+                    </div>
+                    <h3>Real-time Monitoring</h3>
+                    <p>24/7 surveillance of your digital assets with instant alerts for any security events.</p>
+                    <div class="security-tech">
+                        <span>24/7 SOC</span>
+                        <span>Instant Alerts</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="security-features">
+                <div class="feature-highlight">
+                    <i class="fas fa-bolt"></i>
+                    <div>
+                        <h4>99.9% Uptime SLA</h4>
+                        <p>Guaranteed service availability with enterprise SLA</p>
+                    </div>
+                </div>
+                <div class="feature-highlight">
+                    <i class="fas fa-globe"></i>
+                    <div>
+                        <h4>Global CDN</h4>
+                        <p>Data centers across 5 continents for low latency</p>
+                    </div>
+                </div>
+                <div class="feature-highlight">
+                    <i class="fas fa-shield-check"></i>
+                    <div>
+                        <h4>SOC2 Type II Certified</h4>
+                        <p>Highest standard for security compliance</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Plans -->
+    <section id="pricing" class="section pricing-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Premium Protection Plans</h2>
+                <p class="section-subtitle">Choose your level of elite security</p>
+            </div>
+            
+            <div class="pricing-switch">
+                <span class="switch-label">Monthly</span>
+                <label class="switch">
+                    <input type="checkbox" id="annualToggle">
+                    <span class="slider"></span>
+                </label>
+                <span class="switch-label">Annual <span class="save-badge">Save 20%</span></span>
+            </div>
+            
+            <div class="pricing-cards">
+                <!-- Core Plan -->
+                <div class="pricing-card" data-plan="core">
+                    <div class="plan-badge">Entry Level</div>
+                    <div class="plan-header">
+                        <h3>Quanta Core</h3>
+                        <p class="plan-description">Essential protection for individuals</p>
+                    </div>
+                    <div class="plan-price">
+                        <span class="price monthly">$19</span>
+                        <span class="price annual">$15</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> <span>Protect up to 2 social accounts</span></li>
+                        <li><i class="fas fa-check"></i> <span>Basic threat alerts</span></li>
+                        <li><i class="fas fa-check"></i> <span>Email support</span></li>
+                        <li><i class="fas fa-times"></i> <span class="disabled">Blue tick verification</span></li>
+                        <li><i class="fas fa-times"></i> <span class="disabled">Secure wallet access</span></li>
+                        <li><i class="fas fa-times"></i> <span class="disabled">Priority monitoring</span></li>
+                    </ul>
+                    <button class="plan-btn" data-plan="core">
+                        <i class="fas fa-play-circle"></i>
+                        Start Free Trial
+                    </button>
+                </div>
+                
+                <!-- Pro Plan -->
+                <div class="pricing-card popular" data-plan="pro">
+                    <div class="plan-badge">Most Popular</div>
+                    <div class="plan-header">
+                        <h3>Quanta Pro</h3>
+                        <p class="plan-description">Advanced security for professionals</p>
+                    </div>
+                    <div class="plan-price">
+                        <span class="price monthly">$49</span>
+                        <span class="price annual">$39</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> <span>Protect up to 5 social accounts</span></li>
+                        <li><i class="fas fa-check"></i> <span>Blue tick verification</span></li>
+                        <li><i class="fas fa-check"></i> <span>Priority monitoring</span></li>
+                        <li><i class="fas fa-check"></i> <span>Secure wallet access</span></li>
+                        <li><i class="fas fa-check"></i> <span>24/7 phone support</span></li>
+                        <li><i class="fas fa-check"></i> <span>Advanced threat analytics</span></li>
+                    </ul>
+                    <button class="plan-btn primary" data-plan="pro">
+                        <i class="fas fa-rocket"></i>
+                        Start Free Trial
+                    </button>
+                </div>
+                
+                <!-- Elite Plan -->
+                <div class="pricing-card elite" data-plan="elite">
+                    <div class="plan-badge">Enterprise Grade</div>
+                    <div class="plan-header">
+                        <h3>Quanta Elite</h3>
+                        <p class="plan-description">Maximum protection for brands</p>
+                    </div>
+                    <div class="plan-price">
+                        <span class="price monthly">$99</span>
+                        <span class="price annual">$79</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> <span>Unlimited social accounts</span></li>
+                        <li><i class="fas fa-check"></i> <span>Full verification status</span></li>
+                        <li><i class="fas fa-check"></i> <span>Real-time threat intelligence</span></li>
+                        <li><i class="fas fa-check"></i> <span>Priority 24/7 support</span></li>
+                        <li><i class="fas fa-check"></i> <span>Exclusive Elite badge</span></li>
+                        <li><i class="fas fa-check"></i> <span>Custom security protocols</span></li>
+                    </ul>
+                    <button class="plan-btn elite-btn" data-plan="elite">
+                        <i class="fas fa-crown"></i>
+                        Start Free Trial
+                    </button>
+                </div>
+            </div>
+            
+            <div class="pricing-footer">
+                <p><i class="fas fa-shield-check"></i> All plans include 1-month free trial. No credit card required.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Membership Card -->
+    <section id="membership" class="section membership-section">
+        <div class="container">
+            <div class="membership-container">
+                <div class="membership-info">
+                    <div class="membership-badge">
+                        <i class="fas fa-gem"></i>
+                        <span>Exclusive Membership</span>
+                    </div>
+                    
+                    <h2 class="section-title">Quanta Digital Membership Card</h2>
+                    
+                    <p class="membership-description">
+                        This exclusive virtual card certifies you as an Official Member of Quanta. 
+                        Includes identity verification, premium security status, and access to 
+                        Quanta's secure payment ecosystem.
+                    </p>
+                    
+                    <div class="membership-features">
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-id-card"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Virtual Member ID</h4>
+                                <p>Unique digital identity within Quanta network</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-shield-check"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Verification Seal</h4>
+                                <p>Certified security status across platforms</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-wallet"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Secure Wallet Access</h4>
+                                <p>Encrypted payment and receipt system</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="membership-price">
+                        <div class="price-display">
+                            <span class="price">$50</span>
+                            <div class="price-info">
+                                <h4>One-time payment</h4>
+                                <p>Lifetime validity • No renewal fees</p>
+                            </div>
+                        </div>
+                        
+                        <button class="membership-btn" id="buyMembership">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Purchase Membership Card</span>
+                            <div class="btn-sparkle"></div>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="membership-card-container">
+                    <div class="card-3d" id="membershipCard">
+                        <div class="card-front">
+                            <div class="card-header">
+                                <div class="card-logo">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <span>QUANTA</span>
+                                </div>
+                                <div class="card-tier elite">
+                                    <i class="fas fa-crown"></i>
+                                    <span>ELITE</span>
+                                </div>
+                            </div>
+                            
+                            <div class="card-body">
+                                <div class="chip-container">
+                                    <div class="chip">
+                                        <div class="chip-lines"></div>
+                                        <div class="chip-lines"></div>
+                                        <div class="chip-lines"></div>
+                                    </div>
+                                    <div class="contactless">
+                                        <i class="fas fa-wifi"></i>
+                                    </div>
+                                </div>
+                                
+                                <div class="card-number">
+                                    <span>4 8 1 2</span>
+                                    <span>3 9 0 1</span>
+                                    <span>5 5 6 7</span>
+                                    <span>2 3 4 1</span>
+                                </div>
+                            </div>
+                            
+                            <div class="card-footer">
+                                <div class="card-holder">
+                                    <p>CARDHOLDER NAME</p>
+                                    <h4>ALEXANDER CHEN</h4>
+                                </div>
+                                <div class="card-expiry">
+                                    <p>VALID THRU</p>
+                                    <h4>12/28</h4>
+                                </div>
+                                <div class="card-type">
+                                    <i class="fab fa-cc-visa"></i>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="card-back">
+                            <div class="magnetic-strip"></div>
+                            <div class="signature-strip">
+                                <p>AUTHORIZED SIGNATURE</p>
+                                <div class="signature">
+                                    <div class="sig-line"></div>
+                                    <div class="sig-line"></div>
+                                    <div class="sig-line"></div>
+                                </div>
+                            </div>
+                            <div class="cvv-strip">
+                                <p>CVV</p>
+                                <div class="cvv-box">3 6 9</div>
+                            </div>
+                            <div class="hologram">
+                                <div class="hologram-shine"></div>
+                                <div class="hologram-pattern"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card-controls">
+                        <button class="card-btn" id="flipCard">
+                            <i class="fas fa-sync-alt"></i>
+                            <span>Flip Card</span>
+                        </button>
+                        <button class="card-btn" id="viewDetails">
+                            <i class="fas fa-info-circle"></i>
+                            <span>View Details</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Secure Your Digital Identity?</h2>
+                <p>Join thousands of professionals and brands who trust Quanta for elite-level protection.</p>
+                
+                <div class="cta-actions">
+                    <button class="cta-btn primary" id="finalTrial">
+                        <i class="fas fa-shield-alt"></i>
+                        Start Your Free Trial
+                    </button>
+                    <button class="cta-btn secondary" id="contactSales">
+                        <i class="fas fa-headset"></i>
+                        Contact Sales
+                    </button>
+                </div>
+                
+                <div class="cta-trust">
+                    <p><i class="fas fa-check-circle"></i> No credit card required</p>
+                    <p><i class="fas fa-check-circle"></i> Cancel anytime</p>
+                    <p><i class="fas fa-check-circle"></i> 30-day money back guarantee</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>QUANTA</span>
+                    </div>
+                    <p class="footer-tagline">Protection Beyond Verification</p>
+                    <p class="footer-description">
+                        Enterprise-grade cybersecurity for your digital identity. 
+                        Trusted by professionals worldwide.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Product</h4>
+                    <a href="#how-it-works">How It Works</a>
+                    <a href="#security">Security</a>
+                    <a href="#pricing">Pricing</a>
+                    <a href="#membership">Membership</a>
+                    <a href="#">Features</a>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <a href="#">About Us</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Blog</a>
+                    <a href="#">Press</a>
+                    <a href="#">Contact</a>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <a href="#">Documentation</a>
+                    <a href="#">API Reference</a>
+                    <a href="#">Help Center</a>
+                    <a href="#">Community</a>
+                    <a href="#">Status</a>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                    <a href="#">GDPR</a>
+                    <a href="#">Compliance</a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="copyright">
+                    <p>&copy; 2023 Quanta Cybersecurity. All rights reserved.</p>
+                    <p>Securing Digital Identity at an Elite Level</p>
+                </div>
+                <div class="footer-badges">
+                    <div class="badge">
+                        <i class="fas fa-lock"></i>
+                        <span>SSL Secured</span>
+                    </div>
+                    <div class="badge">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>SOC2 Compliant</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div class="modal-overlay" id="trialModal">
+        <div class="modal">
+            <button class="modal-close">&times;</button>
+            <div class="modal-header">
+                <i class="fas fa-rocket"></i>
+                <h3>Start Your Free Trial</h3>
+                <p>Experience elite protection for 1 month, no credit card required</p>
+            </div>
+            
+            <div class="modal-body">
+                <form id="trialForm">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="Enter your full name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="Enter your work email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="plan">Select Plan</label>
+                        <select id="plan" required>
+                            <option value="" disabled selected>Choose your plan</option>
+                            <option value="core">Quanta Core - Essential Protection</option>
+                            <option value="pro">Quanta Pro - Advanced Security</option>
+                            <option value="elite">Quanta Elite - Maximum Protection</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="accounts">Number of Accounts</label>
+                        <input type="range" id="accounts" min="1" max="20" value="3">
+                        <div class="range-value">
+                            <span id="accountCount">3</span> social accounts
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-shield-alt"></i>
+                        Start Free Trial
+                    </button>
+                </form>
+                
+                <div class="modal-security">
+                    <i class="fas fa-lock"></i>
+                    <span>Your information is 256-bit encrypted</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="demoModal">
+        <div class="modal demo-modal">
+            <button class="modal-close">&times;</button>
+            <div class="modal-header">
+                <i class="fas fa-desktop"></i>
+                <h3>Live Dashboard Demo</h3>
+                <p>Interactive preview of Quanta's security dashboard</p>
+            </div>
+            
+            <div class="demo-content">
+                <div class="demo-dashboard">
+                    <!-- Demo dashboard content -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="successToast">
+        <div class="toast-icon">
+            <i class="fas fa-check-circle"></i>
+        </div>
+        <div class="toast-content">
+            <h4>Success!</h4>
+            <p>Your free trial has been activated</p>
+        </div>
+        <button class="toast-close">&times;</button>
+    </div>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Security Scanner Animation -->
+    <div class="scanner-line"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
